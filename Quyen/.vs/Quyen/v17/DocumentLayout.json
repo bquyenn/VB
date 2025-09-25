@@ -1,0 +1,40 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ADMIN\\source\\repos\\Quyen\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF897A7-61A8-436A-BE73-1193546A9103}|Quyen.vbproj|c:\\users\\admin\\source\\repos\\quyen\\formthem.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{6FF897A7-61A8-436A-BE73-1193546A9103}|Quyen.vbproj|solutionrelative:formthem.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormThem.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\Quyen\\FormThem.vb",
+              "RelativeDocumentMoniker": "FormThem.vb",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\Quyen\\FormThem.vb [Design]",
+              "RelativeToolTip": "FormThem.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-25T08:59:23.291Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

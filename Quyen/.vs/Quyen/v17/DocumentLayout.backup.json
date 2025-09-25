@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ADMIN\\source\\repos\\Quyen\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF897A7-61A8-436A-BE73-1193546A9103}|Quyen.vbproj|c:\\users\\admin\\source\\repos\\quyen\\formdathang.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{6FF897A7-61A8-436A-BE73-1193546A9103}|Quyen.vbproj|solutionrelative:formdathang.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF897A7-61A8-436A-BE73-1193546A9103}|Quyen.vbproj|c:\\users\\admin\\source\\repos\\quyen\\formcsdl.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{6FF897A7-61A8-436A-BE73-1193546A9103}|Quyen.vbproj|solutionrelative:formcsdl.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FF897A7-61A8-436A-BE73-1193546A9103}|Quyen.vbproj|c:\\users\\admin\\source\\repos\\quyen\\formthem.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{6FF897A7-61A8-436A-BE73-1193546A9103}|Quyen.vbproj|solutionrelative:formthem.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormThem.vb",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\Quyen\\FormThem.vb",
+              "RelativeDocumentMoniker": "FormThem.vb",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\Quyen\\FormThem.vb",
+              "RelativeToolTip": "FormThem.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-25T08:32:31.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormCSDL.vb",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\Quyen\\FormCSDL.vb",
+              "RelativeDocumentMoniker": "FormCSDL.vb",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\Quyen\\FormCSDL.vb",
+              "RelativeToolTip": "FormCSDL.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-25T08:31:36.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormDatHang.vb",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\Quyen\\FormDatHang.vb",
+              "RelativeDocumentMoniker": "FormDatHang.vb",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\Quyen\\FormDatHang.vb",
+              "RelativeToolTip": "FormDatHang.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-25T08:07:40.725Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
